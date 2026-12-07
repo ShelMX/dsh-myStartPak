@@ -32,12 +32,6 @@
 
 См. [AGENTS.md](./AGENTS.md) — там полный список задач и детальные инструкции по каждому плагину.
 
-## Что намеренно не входит в набор
-
-- Плагины-панели и локальные швы (restart-button, connectors-panel, hindsight-panel, supabase-panel, times-digest) — это локальные дополнения моей среды, не часть универсального стартового набора.
-- `@openviking/dsh-memory-plugin` — альтернатива памяти; здесь намеренно используется MemOS.
-- `dshmarket` — маркет-индекс; awesome-dsh-plugin взят как основной справочник.
-
 ## Лицензия
 
 MIT — см. [LICENSE](./LICENSE).
