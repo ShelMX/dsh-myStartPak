@@ -26,6 +26,7 @@
 | 5 | **mattpocock/skills** | Набор скиллов «для настоящих инженеров» (27 скиллов); ставится через обёртку `dsh-mattpocock-skills-deck` | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) | `dsh plugin --profile web add dsh-mattpocock-skills-deck` |
 | 6 | **archify** | Навык рисования архитектурных схем (skill-only bundle, навык Archify) | [github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) | `dsh plugin --profile web add @tt-a1i/archify-dsh@1.2.0` |
 | 7 | **MemOS** (локальный плагин) | Память для агента: персистентная память, гибридный поиск (FTS5 + вектор), эволюция скиллов, Multi-agent, Viewer на 127.0.0.1:18801 | [github.com/MemTensor/MemOS](https://github.com/MemTensor/MemOS/tree/main) | Одна команда-установщик или `dsh plugin --profile web add @memtensor/memos-local-plugin@<version>` |
+| 8 | **dsh-chat-import** | Импорт истории переписки из 25+ AI-агентов (Claude Code, Codex, Gemini CLI, OpenCode, Cursor, Cline, Zed, Hermes, DSH и др.) в ДСХ как продолживаемые сессии — вызовы инструментов, рассуждения и результаты сохраняются; есть обратный экспорт и синхронизация | [github.com/Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | `dsh plugin --profile web add dsh-chat-import` |
 
 ## Порядок установки
 
